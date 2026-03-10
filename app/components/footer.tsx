@@ -10,7 +10,7 @@ const socials = [
     },
     {
         icon: Linkedin,
-        href: "https://linkedin.com/in/username",
+        href: "https://www.linkedin.com/in/iqbal-fadhila-rahman/",
         label: "LinkedIn",
     },
     {
