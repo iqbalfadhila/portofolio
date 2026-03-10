@@ -24,8 +24,10 @@ export default function Footer() {
     return (
         <footer
             className="h-14 px-6 flex items-center justify-between
-                       bg-[var(--foreground)] text-[var(--background)]
-                       border-t border-[var(--foreground)]/10 dark:border-[var(--background)]/10"
+                       bg-[var(--backgroud)] text-[var(--foreground
+foreground)]
+                       border-t border-[var(--backgroud)]/10 dark:border-[var(--foreground
+foreground)]/10"
         >
             {/* LEFT */}
             <p className="text-sm opacity-60 whitespace-nowrap">
@@ -43,7 +45,8 @@ export default function Footer() {
                         rel="noopener noreferrer"
                         aria-label={label}
                         className="p-2 rounded-full
-                                   hover:bg-[var(--foreground)]/10 dark:hover:bg-[var(--background)]/10
+                                   hover:bg-[var(--backgroud)]/10 dark:hover:bg-[var(--foreground
+foreground)]/10
                                    transition"
                     >
                         <Icon size={18} />

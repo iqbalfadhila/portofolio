@@ -12,6 +12,8 @@ import {
     Building,
     Building2,
     Code,
+    Award,
+    FolderCode,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
@@ -23,6 +25,8 @@ const navItems = [
     { id: "work", icon: Building },
     { id: "non-formal-education", icon: Building2 },
     { id: "skill", icon: Code },
+    { id: "certification", icon: Award },
+    { id: "projects", icon: FolderCode },
 ];
 
 export default function Navbar() {

@@ -247,7 +247,7 @@ export default function About() {
                         </motion.p>
 
                         {/* stat highlights */}
-                        <motion.div
+                        {/* <motion.div
                             variants={textItem}
                             className="flex gap-10 mt-10"
                         >
@@ -265,7 +265,7 @@ export default function About() {
                                     </p>
                                 </div>
                             ))}
-                        </motion.div>
+                        </motion.div> */}
                     </motion.div>
                 </div>
             </div>

@@ -6,7 +6,7 @@ export default function Contact() {
     return (
         <section
             id="contact"
-            className="relative min-h-screen flex items-center
+            className="relative min-h-screen snap-start flex items-center
                        bg-[var(--foreground)] text-[var(--background)]"
         >
             <div className="w-full max-w-xl mx-auto px-6">

@@ -25,9 +25,9 @@
    BASE STYLES
 ================================ */
 
-* {
+/* * {
     will-change: transform;
-}
+} */
 
 html {
     scroll-behavior: smooth;

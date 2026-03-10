@@ -11,6 +11,7 @@ import NonFormalEducation from "./components/nonFormalEducation";
 import Skills from "./components/skill";
 import Certification from "./components/certification";
 import Reveal from "./components/Reveal";
+import Projects from "./components/Projects";
 
 export const metadata: Metadata = {
     title: "Iqbal Fadhila Rahman | Web Developer",
@@ -38,6 +39,12 @@ export default function Home() {
             </Reveal>
             <Reveal delay={0.5}>
                 <Skills />
+            </Reveal>
+            <Reveal delay={0.6}>
+                <Certification />
+            </Reveal>
+            <Reveal delay={0.7}>
+                <Projects />
             </Reveal>
 
             <Footer />

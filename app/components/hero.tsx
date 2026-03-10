@@ -64,7 +64,7 @@ export default function Hero() {
     return (
         <section
             id="home"
-            className="relative min-h-screen flex items-center justify-center overflow-hidden
+            className="relative min-h-screen snap-start flex items-center justify-center overflow-hidden
                        bg-[var(--background)] text-[var(--foreground)]"
         >
             {/* PARALLAX BLOBS */}
