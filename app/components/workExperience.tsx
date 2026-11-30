@@ -4,29 +4,29 @@ import { motion, type Variants } from "framer-motion";
 import { Briefcase, Calendar } from "lucide-react";
 
 const experiences = [
-    {
-        company: "PT Sukaharja Quail Indonesia",
-        location: "Bogor, Indonesia",
-        year: "Dec 2024 - Present",
-        position: "IT STAFF",
-        points: [
-            "Collaborated in system architecture planning and development of various internal applications including ERP modules.",
-            "Built backend services using Node.js, Laravel, and Spring Boot with MySQL.",
-            "Handled VPS deployment + CI/CD pipelines via GitHub Actions + Docker.",
-            "Ensured scalability, reliability, and production-ready systems.",
-        ],
-    },
-    {
-        company: "PT Sukaharja Quail Indonesia",
-        location: "Bogor, Indonesia",
-        year: "Jul 2024 - Dec 2024",
-        position: "Intern",
-        points: [
-            "Developed company profile website + investment dashboard.",
-            "Designed UI/UX + interactive prototypes using Figma.",
-            "Integrated frontend + backend with optimized DB performance.",
-        ],
-    },
+    // {
+    //     company: "PT Sukaharja Quail Indonesia",
+    //     location: "Bogor, Indonesia",
+    //     year: "Dec 2024 - Present",
+    //     position: "IT STAFF",
+    //     points: [
+    //         "Collaborated in system architecture planning and development of various internal applications including ERP modules.",
+    //         "Built backend services using Node.js, Laravel, and Spring Boot with MySQL.",
+    //         "Handled VPS deployment + CI/CD pipelines via GitHub Actions + Docker.",
+    //         "Ensured scalability, reliability, and production-ready systems.",
+    //     ],
+    // },
+    // {
+    //     company: "PT Sukaharja Quail Indonesia",
+    //     location: "Bogor, Indonesia",
+    //     year: "Jul 2024 - Dec 2024",
+    //     position: "Intern",
+    //     points: [
+    //         "Developed company profile website + investment dashboard.",
+    //         "Designed UI/UX + interactive prototypes using Figma.",
+    //         "Integrated frontend + backend with optimized DB performance.",
+    //     ],
+    // },
     {
         company: "Badan Standardisasi Nasional (BSN)",
         location: "Jakarta, Indonesia",

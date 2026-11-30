@@ -28,15 +28,15 @@ const card: Variants = {
 };
 
 const projects = [
-    {
-        title: "Sukaquail",
-        description:
-            "Company profile website for PT Sukaharja Quail Indonesia.",
-        image: "/projects/CPSQI.png",
-        tech: ["Node.Js", "Express.Js", "React.Js", "MySQL"],
-        github: "#",
-        demo: "https://sukaquail.com",
-    },
+    // {
+    //     title: "Sukaquail",
+    //     description:
+    //         "Company profile website for PT Sukaharja Quail Indonesia.",
+    //     image: "/projects/CPSQI.png",
+    //     tech: ["Node.Js", "Express.Js", "React.Js", "MySQL"],
+    //     github: "#",
+    //     demo: "https://sukaquail.com",
+    // },
     {
         title: "ERP",
         description:
